@@ -1,0 +1,5 @@
+# build outputs
+*.o
+*.d
+huff
+run_tests
